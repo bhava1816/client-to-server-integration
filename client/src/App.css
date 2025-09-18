@@ -1,0 +1,23 @@
+.App {
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+}
+
+#main{
+  border: 2px solid black;
+  width: 500px;
+  margin: 30px;
+  background-color: red;
+}
+h1{
+  border: 2px solid black;
+  width: 300px;
+  background-color: brown;
+}
+#images{
+  width: 100px;
+}
+#images:hover {
+  transform: scale(1.5);
+}
